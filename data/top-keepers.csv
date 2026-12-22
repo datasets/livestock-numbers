@@ -1,0 +1,1059 @@
+species,year,country,head,share_of_world
+Cattle,1961,India,175600000,18.6
+Cattle,1962,India,173900000,18.2
+Cattle,1963,India,173971008,17.9
+Cattle,1964,India,175800000,17.8
+Cattle,1965,India,175900000,17.4
+Cattle,1966,India,176212000,17.1
+Cattle,1967,India,176384000,16.8
+Cattle,1968,India,176731008,16.6
+Cattle,1969,India,177086000,16.6
+Cattle,1970,India,177442000,16.4
+Cattle,1971,India,177814000,16.2
+Cattle,1972,India,178384000,15.9
+Cattle,1973,India,178331008,15.7
+Cattle,1974,India,178580000,15.3
+Cattle,1975,India,179457008,15.1
+Cattle,1976,India,180350000,15.0
+Cattle,1977,India,180286000,15.0
+Cattle,1978,India,181992000,15.1
+Cattle,1979,India,184300000,15.2
+Cattle,1980,India,186500000,15.3
+Cattle,1981,India,188700000,15.4
+Cattle,1982,India,192453008,15.5
+Cattle,1983,India,193797008,15.5
+Cattle,1984,India,195154000,15.5
+Cattle,1985,India,196520000,15.6
+Cattle,1986,India,197895008,15.6
+Cattle,1987,India,199695008,15.7
+Cattle,1988,India,200650000,15.7
+Cattle,1989,India,201600000,15.6
+Cattle,1990,India,202500000,15.6
+Cattle,1991,India,203500000,15.6
+Cattle,1992,India,204584000,15.6
+Cattle,1993,India,203634000,15.5
+Cattle,1994,India,202684000,15.3
+Cattle,1995,India,201734000,15.2
+Cattle,1996,India,200784000,15.1
+Cattle,1997,India,198882000,15.2
+Cattle,1998,India,196535008,15.0
+Cattle,1999,India,194216000,14.8
+Cattle,2000,India,191924000,14.5
+Cattle,2001,India,189660000,14.4
+Cattle,2002,India,187422000,14.1
+Cattle,2003,Brazil,195551576,14.5
+Cattle,2004,Brazil,204512737,15.0
+Cattle,2005,Brazil,207156696,15.1
+Cattle,2006,Brazil,205886244,14.8
+Cattle,2007,Brazil,199752014,14.2
+Cattle,2008,Brazil,202306731,14.3
+Cattle,2009,Brazil,205307954,14.6
+Cattle,2010,Brazil,209541109,14.8
+Cattle,2011,Brazil,212815311,15.0
+Cattle,2012,Brazil,211279082,14.8
+Cattle,2013,Brazil,211764292,14.8
+Cattle,2014,Brazil,212366132,14.8
+Cattle,2015,Brazil,215220508,14.8
+Cattle,2016,Brazil,218190768,14.8
+Cattle,2017,Brazil,215003578,14.5
+Cattle,2018,Brazil,213809445,14.4
+Cattle,2019,Brazil,215008958,14.3
+Cattle,2020,Brazil,217836282,14.3
+Cattle,2021,Brazil,224601992,14.6
+Cattle,2022,Brazil,234851536,15.1
+Cattle,2023,Brazil,238620910,15.2
+Cattle,2024,Brazil,238180757,15.1
+Buffaloes,1961,India,51207920,58.0
+Buffaloes,1962,India,51541008,57.7
+Buffaloes,1963,India,51355008,57.2
+Buffaloes,1964,India,52200000,55.9
+Buffaloes,1965,India,52540000,55.7
+Buffaloes,1966,India,52955008,53.5
+Buffaloes,1967,India,53856000,53.2
+Buffaloes,1968,India,54609008,52.3
+Buffaloes,1969,India,55364000,52.1
+Buffaloes,1970,India,56118000,52.3
+Buffaloes,1971,India,56876000,52.3
+Buffaloes,1972,India,57426000,52.4
+Buffaloes,1973,India,58649008,52.8
+Buffaloes,1974,India,59560000,52.7
+Buffaloes,1975,India,59920000,53.0
+Buffaloes,1976,India,60930000,53.5
+Buffaloes,1977,India,62029008,54.0
+Buffaloes,1978,India,63330000,54.3
+Buffaloes,1979,India,64680000,54.4
+Buffaloes,1980,India,66070000,54.4
+Buffaloes,1981,India,67500000,54.3
+Buffaloes,1982,India,69784000,54.7
+Buffaloes,1983,India,71573008,55.0
+Buffaloes,1984,India,73396000,55.1
+Buffaloes,1985,India,75250000,55.2
+Buffaloes,1986,India,77155008,54.4
+Buffaloes,1987,India,75967000,53.6
+Buffaloes,1988,India,77470000,53.9
+Buffaloes,1989,India,79000000,54.2
+Buffaloes,1990,India,80570000,54.4
+Buffaloes,1991,India,82160000,54.9
+Buffaloes,1992,India,84206000,55.2
+Buffaloes,1993,India,85318000,55.4
+Buffaloes,1994,India,86444000,55.3
+Buffaloes,1995,India,87585000,55.3
+Buffaloes,1996,India,88741000,55.7
+Buffaloes,1997,India,89918000,57.3
+Buffaloes,1998,India,91204000,56.8
+Buffaloes,1999,India,92508000,57.0
+Buffaloes,2000,India,93831000,57.1
+Buffaloes,2001,India,95173000,57.2
+Buffaloes,2002,India,96534000,57.2
+Buffaloes,2003,India,97922000,57.1
+Buffaloes,2004,India,99724000,57.3
+Buffaloes,2005,India,101559000,57.4
+Buffaloes,2006,India,103427000,57.3
+Buffaloes,2007,India,105340000,57.2
+Buffaloes,2008,India,106014000,57.0
+Buffaloes,2009,India,106693000,54.9
+Buffaloes,2010,India,107375000,55.3
+Buffaloes,2011,India,108063000,55.3
+Buffaloes,2012,India,108702122,55.3
+Buffaloes,2013,India,109400000,55.5
+Buffaloes,2014,India,110000000,55.5
+Buffaloes,2015,India,110313638,55.2
+Buffaloes,2016,India,110361500,54.9
+Buffaloes,2017,India,110233529,54.7
+Buffaloes,2018,India,110045533,54.6
+Buffaloes,2019,India,109851678,54.5
+Buffaloes,2020,India,109668844,53.8
+Buffaloes,2021,India,111450919,53.6
+Buffaloes,2022,India,111749635,52.9
+Buffaloes,2023,India,112063575,53.0
+Buffaloes,2024,India,112377516,53.0
+Sheep,1961,Australia,152678576,15.4
+Sheep,1962,Australia,157712336,15.8
+Sheep,1963,Australia,158626288,15.9
+Sheep,1964,Australia,164980864,16.3
+Sheep,1965,Australia,170621488,16.6
+Sheep,1966,Australia,157563168,15.2
+Sheep,1967,Australia,164236880,15.5
+Sheep,1968,Australia,166912000,15.6
+Sheep,1969,Australia,174602400,16.2
+Sheep,1970,Australia,180079584,16.9
+Sheep,1971,Australia,177792048,16.7
+Sheep,1972,Australia,162910384,15.7
+Sheep,1973,Australia,140028576,13.8
+Sheep,1974,Australia,145175312,14.1
+Sheep,1975,Australia,151653216,14.5
+Sheep,1976,Australia,148643008,14.2
+Sheep,1977,USSR,139834000,13.5
+Sheep,1978,USSR,141025008,13.4
+Sheep,1979,USSR,142600000,13.4
+Sheep,1980,USSR,143599008,13.1
+Sheep,1981,USSR,141573008,12.7
+Sheep,1982,USSR,142358000,12.6
+Sheep,1983,USSR,142182000,12.6
+Sheep,1984,USSR,145265008,13.0
+Sheep,1985,Australia,149746576,13.4
+Sheep,1986,Australia,146776000,13.0
+Sheep,1987,Australia,149157136,13.1
+Sheep,1988,Australia,152443152,13.1
+Sheep,1989,Australia,161603376,13.5
+Sheep,1990,Australia,170296576,14.1
+Sheep,1991,Australia,163237568,13.8
+Sheep,1992,Australia,148202896,12.7
+Sheep,1993,Australia,138102064,12.3
+Sheep,1994,Australia,132569000,11.9
+Sheep,1995,Australia,120862000,11.2
+Sheep,1996,"China, mainland",127263100,11.9
+Sheep,1997,Australia,120228000,11.5
+Sheep,1998,"China, mainland",120956000,11.5
+Sheep,1999,"China, mainland",127352000,12.0
+Sheep,2000,"China, mainland",131095000,12.3
+Sheep,2001,"China, mainland",130026000,12.5
+Sheep,2002,"China, mainland",130628000,12.6
+Sheep,2003,"China, mainland",133997000,12.8
+Sheep,2004,"China, mainland",143395000,13.4
+Sheep,2005,"China, mainland",152305000,13.8
+Sheep,2006,"China, mainland",151337000,13.6
+Sheep,2007,"China, mainland",146018000,13.0
+Sheep,2008,"China, mainland",142282000,12.9
+Sheep,2009,"China, mainland",143289400,13.0
+Sheep,2010,"China, mainland",145351800,13.2
+Sheep,2011,"China, mainland",145767100,13.0
+Sheep,2012,"China, mainland",145804400,12.8
+Sheep,2013,"China, mainland",152777000,13.1
+Sheep,2014,"China, mainland",152770000,13.2
+Sheep,2015,"China, mainland",162237700,13.7
+Sheep,2016,"China, mainland",166667800,13.9
+Sheep,2017,"China, mainland",164078873,13.5
+Sheep,2018,"China, mainland",161388200,13.3
+Sheep,2019,"China, mainland",163489620,13.1
+Sheep,2020,"China, mainland",173095300,13.4
+Sheep,2021,"China, mainland",186376800,14.1
+Sheep,2022,"China, mainland",194030100,14.4
+Sheep,2023,"China, mainland",192983700,14.2
+Sheep,2024,"China, mainland",182939000,13.4
+Goats,1961,India,60864000,17.5
+Goats,1962,"China, mainland",63120000,17.4
+Goats,1963,"China, mainland",70530000,19.1
+Goats,1964,"China, mainland",67730000,18.4
+Goats,1965,India,63800000,17.4
+Goats,1966,India,64589008,17.5
+Goats,1967,India,65066000,17.6
+Goats,1968,India,65549000,17.4
+Goats,1969,India,66036000,17.5
+Goats,1970,India,66526000,17.6
+Goats,1971,India,67026000,17.6
+Goats,1972,India,67518000,17.6
+Goats,1973,India,69000000,17.9
+Goats,1974,India,71000000,18.0
+Goats,1975,India,72500000,17.9
+Goats,1976,India,74000000,17.8
+Goats,1977,India,75620000,17.9
+Goats,1978,India,79200000,18.0
+Goats,1979,India,83000000,18.2
+Goats,1980,India,86900000,18.7
+Goats,1981,India,91000000,19.2
+Goats,1982,India,95253008,19.7
+Goats,1983,India,98300000,19.9
+Goats,1984,India,99430000,20.4
+Goats,1985,India,99490000,20.4
+Goats,1986,India,102870000,20.5
+Goats,1987,India,110207000,21.0
+Goats,1988,India,111200000,20.3
+Goats,1989,India,112200000,19.4
+Goats,1990,India,113200000,19.1
+Goats,1991,India,114200000,19.0
+Goats,1992,India,115279000,18.9
+Goats,1993,India,116700000,18.9
+Goats,1994,India,118200000,18.3
+Goats,1995,"China, mainland",123083100,18.2
+Goats,1996,"China, mainland",149592800,21.1
+Goats,1997,"China, mainland",123158000,17.6
+Goats,1998,"China, mainland",134801000,18.7
+Goats,1999,"China, mainland",141683000,19.2
+Goats,2000,"China, mainland",148163000,19.7
+Goats,2001,"China, mainland",149456000,19.6
+Goats,2002,"China, mainland",145623000,18.9
+Goats,2003,"China, mainland",148412000,18.9
+Goats,2004,"China, mainland",149679000,18.6
+Goats,2005,"China, mainland",151955000,18.3
+Goats,2006,"China, mainland",146590000,17.7
+Goats,2007,India,140540000,16.4
+Goats,2008,"China, mainland",143365000,16.4
+Goats,2009,"China, mainland",147340400,16.6
+Goats,2010,"China, mainland",141950200,15.9
+Goats,2011,"China, mainland",140874400,15.6
+Goats,2012,"China, mainland",139323000,15.1
+Goats,2013,India,140048182,14.8
+Goats,2014,India,141293209,14.6
+Goats,2015,India,142874037,14.5
+Goats,2016,"China, mainland",145075100,14.4
+Goats,2017,India,145810486,14.2
+Goats,2018,India,147301276,14.2
+Goats,2019,India,148884786,13.8
+Goats,2020,India,153360000,14.0
+Goats,2021,India,160000000,14.5
+Goats,2022,India,177300000,15.6
+Goats,2023,India,194250000,16.7
+Goats,2024,India,210632609,17.7
+Pigs,1961,"China, mainland",82270000,20.3
+Pigs,1962,"China, mainland",75520000,17.9
+Pigs,1963,"China, mainland",99970000,22.3
+Pigs,1964,"China, mainland",131800000,28.7
+Pigs,1965,"China, mainland",152470000,30.7
+Pigs,1966,"China, mainland",166925008,32.7
+Pigs,1967,"China, mainland",193360000,35.3
+Pigs,1968,"China, mainland",190060000,34.7
+Pigs,1969,"China, mainland",178630000,33.2
+Pigs,1970,"China, mainland",172510000,31.5
+Pigs,1971,"China, mainland",206101008,33.3
+Pigs,1972,"China, mainland",250350000,37.4
+Pigs,1973,"China, mainland",263680000,38.5
+Pigs,1974,"China, mainland",257940000,37.5
+Pigs,1975,"China, mainland",260780000,38.0
+Pigs,1976,"China, mainland",281169920,41.2
+Pigs,1977,"China, mainland",287247104,40.4
+Pigs,1978,"China, mainland",291777024,39.6
+Pigs,1979,"China, mainland",301285120,39.4
+Pigs,1980,"China, mainland",319705088,40.1
+Pigs,1981,"China, mainland",305431040,39.1
+Pigs,1982,"China, mainland",293700096,38.2
+Pigs,1983,"China, mainland",300780032,38.7
+Pigs,1984,"China, mainland",298535936,37.9
+Pigs,1985,"China, mainland",306791936,38.6
+Pigs,1986,"China, mainland",331396096,40.1
+Pigs,1987,"China, mainland",337190912,40.3
+Pigs,1988,"China, mainland",324456000,39.1
+Pigs,1989,"China, mainland",338795808,40.1
+Pigs,1990,"China, mainland",345754816,40.7
+Pigs,1991,"China, mainland",362408000,41.7
+Pigs,1992,"China, mainland",369646000,42.5
+Pigs,1993,"China, mainland",384211000,43.9
+Pigs,1994,"China, mainland",393001000,44.5
+Pigs,1995,"China, mainland",414615400,46.3
+Pigs,1996,"China, mainland",441691900,48.5
+Pigs,1997,"China, mainland",362836000,43.5
+Pigs,1998,"China, mainland",400348000,46.0
+Pigs,1999,"China, mainland",422563000,47.4
+Pigs,2000,"China, mainland",431442000,48.0
+Pigs,2001,"China, mainland",416336000,47.2
+Pigs,2002,"China, mainland",419505000,47.0
+Pigs,2003,"China, mainland",417762000,46.5
+Pigs,2004,"China, mainland",413818000,46.4
+Pigs,2005,"China, mainland",421234000,46.6
+Pigs,2006,"China, mainland",433191008,46.8
+Pigs,2007,"China, mainland",418504000,45.5
+Pigs,2008,"China, mainland",439895008,46.9
+Pigs,2009,"China, mainland",471772100,48.8
+Pigs,2010,"China, mainland",467652500,48.1
+Pigs,2011,"China, mainland",470748100,48.4
+Pigs,2012,"China, mainland",480302400,48.8
+Pigs,2013,"China, mainland",478931400,48.9
+Pigs,2014,"China, mainland",478931400,48.4
+Pigs,2015,"China, mainland",471602100,47.5
+Pigs,2016,"China, mainland",458028900,46.4
+Pigs,2017,"China, mainland",441589162,45.1
+Pigs,2018,"China, mainland",428171139,44.6
+Pigs,2019,"China, mainland",310406902,36.9
+Pigs,2020,"China, mainland",406504200,43.3
+Pigs,2021,"China, mainland",449224200,45.5
+Pigs,2022,"China, mainland",452560000,46.0
+Pigs,2023,"China, mainland",434222700,45.0
+Pigs,2024,"China, mainland",427430000,44.4
+Horses,1961,USSR,9900000,15.9
+Horses,1962,USSR,9400000,15.7
+Horses,1963,USSR,9100000,15.5
+Horses,1964,USSR,8500000,14.7
+Horses,1965,USSR,7902000,13.5
+Horses,1966,USSR,7977000,13.5
+Horses,1967,"China, mainland",8200000,13.7
+Horses,1968,"China, mainland",8500000,14.1
+Horses,1969,"China, mainland",8800000,14.6
+Horses,1970,"China, mainland",9200000,15.1
+Horses,1971,"China, mainland",9648000,15.7
+Horses,1972,"China, mainland",9926000,16.2
+Horses,1973,"China, mainland",10341000,16.9
+Horses,1974,"China, mainland",10730000,17.4
+Horses,1975,"China, mainland",11103000,17.9
+Horses,1976,"China, mainland",11299000,18.3
+Horses,1977,"China, mainland",11438000,18.9
+Horses,1978,"China, mainland",11447000,19.1
+Horses,1979,"China, mainland",11245000,18.8
+Horses,1980,"China, mainland",11145000,18.7
+Horses,1981,"China, mainland",11042000,18.5
+Horses,1982,"China, mainland",10972000,18.4
+Horses,1983,"China, mainland",10981000,18.4
+Horses,1984,"China, mainland",10806000,18.2
+Horses,1985,"China, mainland",10978000,18.3
+Horses,1986,"China, mainland",11081000,18.4
+Horses,1987,"China, mainland",10988000,18.3
+Horses,1988,"China, mainland",10691000,17.8
+Horses,1989,"China, mainland",10540000,17.5
+Horses,1990,"China, mainland",10294000,16.9
+Horses,1991,"China, mainland",10174000,16.6
+Horses,1992,"China, mainland",10094000,16.5
+Horses,1993,"China, mainland",10017000,16.9
+Horses,1994,"China, mainland",9959000,16.8
+Horses,1995,"China, mainland",10037300,16.8
+Horses,1996,"China, mainland",10072000,17.0
+Horses,1997,"China, mainland",8715000,15.0
+Horses,1998,"China, mainland",8912000,15.4
+Horses,1999,"China, mainland",8981000,15.5
+Horses,2000,"China, mainland",8914000,15.5
+Horses,2001,"China, mainland",8766000,15.1
+Horses,2002,"China, mainland",8260000,14.5
+Horses,2003,"China, mainland",8088000,14.0
+Horses,2004,United States of America,9000000,15.1
+Horses,2005,United States of America,9200000,15.5
+Horses,2006,United States of America,9200000,15.5
+Horses,2007,United States of America,9200000,15.5
+Horses,2008,United States of America,9106945,15.3
+Horses,2009,United States of America,9004230,15.4
+Horses,2010,United States of America,8888898,15.5
+Horses,2011,United States of America,8375298,14.8
+Horses,2012,United States of America,8148859,14.8
+Horses,2013,United States of America,7922540,14.5
+Horses,2014,United States of America,7699622,14.1
+Horses,2015,United States of America,7463255,13.7
+Horses,2016,United States of America,7247000,13.2
+Horses,2017,United States of America,7117918,13.0
+Horses,2018,United States of America,6976673,12.8
+Horses,2019,United States of America,6851059,12.3
+Horses,2020,United States of America,6726401,11.9
+Horses,2021,United States of America,6595281,11.7
+Horses,2022,United States of America,6460341,11.3
+Horses,2023,Mexico,6416882,11.3
+Horses,2024,Mexico,6421075,11.4
+Donkeys,1961,"China, mainland",7527000,20.4
+Donkeys,1962,"China, mainland",6565000,18.4
+Donkeys,1963,"China, mainland",6454000,18.2
+Donkeys,1964,"China, mainland",6746000,18.7
+Donkeys,1965,"China, mainland",7048000,19.2
+Donkeys,1966,"China, mainland",7438000,19.9
+Donkeys,1967,"China, mainland",7500000,19.8
+Donkeys,1968,"China, mainland",7700000,20.1
+Donkeys,1969,"China, mainland",7900000,20.6
+Donkeys,1970,"China, mainland",8000000,20.6
+Donkeys,1971,"China, mainland",8400000,21.2
+Donkeys,1972,"China, mainland",8513000,21.4
+Donkeys,1973,"China, mainland",8353000,21.2
+Donkeys,1974,"China, mainland",8350000,21.0
+Donkeys,1975,"China, mainland",8233000,20.7
+Donkeys,1976,"China, mainland",8127000,20.6
+Donkeys,1977,"China, mainland",7766000,19.8
+Donkeys,1978,"China, mainland",7630000,19.5
+Donkeys,1979,"China, mainland",7481000,19.2
+Donkeys,1980,"China, mainland",7473000,19.2
+Donkeys,1981,"China, mainland",7748000,19.7
+Donkeys,1982,"China, mainland",8415000,20.9
+Donkeys,1983,"China, mainland",8999000,22.1
+Donkeys,1984,"China, mainland",9449000,23.3
+Donkeys,1985,"China, mainland",9962000,24.4
+Donkeys,1986,"China, mainland",10415000,24.9
+Donkeys,1987,"China, mainland",10689000,25.3
+Donkeys,1988,"China, mainland",10846000,25.3
+Donkeys,1989,"China, mainland",11052000,25.4
+Donkeys,1990,"China, mainland",11136000,25.5
+Donkeys,1991,"China, mainland",11198000,25.6
+Donkeys,1992,"China, mainland",11158000,25.3
+Donkeys,1993,"China, mainland",10983000,26.2
+Donkeys,1994,"China, mainland",10891000,25.8
+Donkeys,1995,"China, mainland",10923000,25.6
+Donkeys,1996,"China, mainland",10745000,25.7
+Donkeys,1997,"China, mainland",9444000,23.1
+Donkeys,1998,"China, mainland",9528000,23.1
+Donkeys,1999,"China, mainland",9558000,22.9
+Donkeys,2000,"China, mainland",9348000,22.6
+Donkeys,2001,"China, mainland",9227000,22.0
+Donkeys,2002,"China, mainland",8815000,20.8
+Donkeys,2003,"China, mainland",8499000,20.1
+Donkeys,2004,"China, mainland",8207000,19.5
+Donkeys,2005,"China, mainland",7919100,18.8
+Donkeys,2006,"China, mainland",7772000,18.3
+Donkeys,2007,"China, mainland",7306000,17.2
+Donkeys,2008,"China, mainland",6891000,16.5
+Donkeys,2009,Ethiopia,5715129,14.1
+Donkeys,2010,Ethiopia,6209665,15.5
+Donkeys,2011,Ethiopia,6438435,16.0
+Donkeys,2012,Sudan,7545275,15.9
+Donkeys,2013,Sudan,7556593,16.0
+Donkeys,2014,Sudan,7563289,15.8
+Donkeys,2015,Ethiopia,7881394,15.6
+Donkeys,2016,Ethiopia,8439220,16.6
+Donkeys,2017,Ethiopia,8845589,17.5
+Donkeys,2018,Ethiopia,9655441,18.9
+Donkeys,2019,Ethiopia,9987762,19.3
+Donkeys,2020,Ethiopia,10791896,20.6
+Donkeys,2021,Ethiopia,10020518,19.1
+Donkeys,2022,Ethiopia,9891415,19.1
+Donkeys,2023,Ethiopia,10572672,19.8
+Donkeys,2024,Ethiopia,10803079,20.0
+Mules and hinnies,1961,Mexico,1549112,14.8
+Mules and hinnies,1962,Mexico,2140585,19.4
+Mules and hinnies,1963,Mexico,1660114,15.7
+Mules and hinnies,1964,Mexico,1730505,16.1
+Mules and hinnies,1965,Mexico,1817000,17.2
+Mules and hinnies,1966,Mexico,1907881,18.0
+Mules and hinnies,1967,Mexico,2003000,18.6
+Mules and hinnies,1968,Mexico,2775439,23.6
+Mules and hinnies,1969,Mexico,2745053,23.1
+Mules and hinnies,1970,Mexico,3173128,25.6
+Mules and hinnies,1971,Mexico,3226000,25.9
+Mules and hinnies,1972,Mexico,3258000,25.8
+Mules and hinnies,1973,Mexico,3291000,25.5
+Mules and hinnies,1974,Mexico,3294000,24.9
+Mules and hinnies,1975,Mexico,3295000,24.5
+Mules and hinnies,1976,"China, mainland",3354000,24.8
+Mules and hinnies,1977,"China, mainland",3536000,26.0
+Mules and hinnies,1978,"China, mainland",3715000,27.2
+Mules and hinnies,1979,"China, mainland",3868000,27.9
+Mules and hinnies,1980,"China, mainland",4023000,31.1
+Mules and hinnies,1981,"China, mainland",4166000,31.6
+Mules and hinnies,1982,"China, mainland",4325000,32.2
+Mules and hinnies,1983,"China, mainland",4464000,32.8
+Mules and hinnies,1984,"China, mainland",4593000,33.3
+Mules and hinnies,1985,"China, mainland",4790000,34.3
+Mules and hinnies,1986,"China, mainland",4972000,35.2
+Mules and hinnies,1987,"China, mainland",5113000,35.5
+Mules and hinnies,1988,"China, mainland",5248000,36.1
+Mules and hinnies,1989,"China, mainland",5366000,36.4
+Mules and hinnies,1990,"China, mainland",5391000,36.5
+Mules and hinnies,1991,"China, mainland",5494000,36.9
+Mules and hinnies,1992,"China, mainland",5606000,37.4
+Mules and hinnies,1993,"China, mainland",5610000,37.5
+Mules and hinnies,1994,"China, mainland",5498000,37.1
+Mules and hinnies,1995,"China, mainland",5552000,38.3
+Mules and hinnies,1996,"China, mainland",5389000,39.4
+Mules and hinnies,1997,"China, mainland",4780000,36.7
+Mules and hinnies,1998,"China, mainland",4806000,36.9
+Mules and hinnies,1999,"China, mainland",4739000,36.4
+Mules and hinnies,2000,"China, mainland",4673000,36.4
+Mules and hinnies,2001,"China, mainland",4530000,35.5
+Mules and hinnies,2002,"China, mainland",4362000,34.5
+Mules and hinnies,2003,"China, mainland",4194000,33.9
+Mules and hinnies,2004,"China, mainland",3957000,32.5
+Mules and hinnies,2005,"China, mainland",3739500,31.3
+Mules and hinnies,2006,"China, mainland",3604000,30.6
+Mules and hinnies,2007,"China, mainland",3451000,29.7
+Mules and hinnies,2008,Mexico,3281000,29.6
+Mules and hinnies,2009,Mexico,3281000,31.9
+Mules and hinnies,2010,Mexico,3280000,34.4
+Mules and hinnies,2011,Mexico,3280000,34.6
+Mules and hinnies,2012,Mexico,3285000,35.2
+Mules and hinnies,2013,Mexico,3285000,36.1
+Mules and hinnies,2014,Mexico,3286000,35.8
+Mules and hinnies,2015,Mexico,3287011,37.0
+Mules and hinnies,2016,Mexico,3287818,37.7
+Mules and hinnies,2017,Mexico,3288586,38.9
+Mules and hinnies,2018,Mexico,3289326,39.9
+Mules and hinnies,2019,Mexico,3290081,40.3
+Mules and hinnies,2020,Mexico,3290683,41.0
+Mules and hinnies,2021,Mexico,3290757,41.4
+Mules and hinnies,2022,Mexico,3291288,41.8
+Mules and hinnies,2023,Mexico,3291971,42.5
+Mules and hinnies,2024,Mexico,3292654,42.7
+Camels,1961,Somalia,2900000,22.5
+Camels,1962,Somalia,3100000,23.6
+Camels,1963,Somalia,3400000,25.0
+Camels,1964,Somalia,3700000,26.2
+Camels,1965,Somalia,3900000,26.8
+Camels,1966,Somalia,4100000,27.0
+Camels,1967,Somalia,4400000,27.8
+Camels,1968,Somalia,4600000,28.0
+Camels,1969,Somalia,4600000,27.9
+Camels,1970,Somalia,4700000,28.4
+Camels,1971,Somalia,4800000,28.6
+Camels,1972,Somalia,4900000,28.9
+Camels,1973,Somalia,4800000,28.7
+Camels,1974,Somalia,5000000,30.0
+Camels,1975,Somalia,5298000,31.1
+Camels,1976,Somalia,5400000,31.2
+Camels,1977,Somalia,5579000,32.2
+Camels,1978,Somalia,5820000,32.8
+Camels,1979,Somalia,5834000,32.4
+Camels,1980,Somalia,5800000,31.9
+Camels,1981,Somalia,6014000,32.3
+Camels,1982,Somalia,6239000,32.4
+Camels,1983,Somalia,6131000,31.8
+Camels,1984,Somalia,6162000,32.0
+Camels,1985,Somalia,6411000,32.9
+Camels,1986,Somalia,6378000,32.9
+Camels,1987,Somalia,6601000,33.5
+Camels,1988,Somalia,6841000,33.8
+Camels,1989,Somalia,6900000,33.7
+Camels,1990,Somalia,6700000,32.6
+Camels,1991,Somalia,6200000,30.9
+Camels,1992,Somalia,5800000,29.3
+Camels,1993,Somalia,5900000,30.2
+Camels,1994,Somalia,6000000,30.2
+Camels,1995,Somalia,6100000,30.2
+Camels,1996,Somalia,6200000,30.7
+Camels,1997,Somalia,6300000,30.9
+Camels,1998,Somalia,6600000,31.6
+Camels,1999,Somalia,6925500,32.1
+Camels,2000,Somalia,7001600,32.1
+Camels,2001,Somalia,7078600,31.7
+Camels,2002,Somalia,7156000,31.3
+Camels,2003,Somalia,7200000,30.6
+Camels,2004,Somalia,7210000,29.5
+Camels,2005,Somalia,7230000,29.1
+Camels,2006,Somalia,7000000,27.8
+Camels,2007,Somalia,7000000,25.1
+Camels,2008,Somalia,7000000,24.0
+Camels,2009,Somalia,7000000,24.1
+Camels,2010,Somalia,7000000,23.6
+Camels,2011,Somalia,7000000,23.2
+Camels,2012,Somalia,7100000,23.3
+Camels,2013,Somalia,7100000,22.7
+Camels,2014,Somalia,7150000,22.3
+Camels,2015,Somalia,7214325,21.9
+Camels,2016,Somalia,7275002,21.5
+Camels,2017,Somalia,7331790,20.9
+Camels,2018,Chad,7765258,21.6
+Camels,2019,Chad,8276416,21.8
+Camels,2020,Chad,8821223,22.3
+Camels,2021,Chad,9401892,23.4
+Camels,2022,Chad,10020784,24.6
+Camels,2023,Chad,10680415,25.1
+Camels,2024,Chad,11379091,25.7
+Llamas and alpacas,1961,Peru,3585000,67.7
+Llamas and alpacas,1962,Peru,3685000,67.7
+Llamas and alpacas,1963,Peru,3850000,68.1
+Llamas and alpacas,1964,Peru,4065000,68.7
+Llamas and alpacas,1965,Peru,4286000,69.4
+Llamas and alpacas,1966,Peru,4244000,68.7
+Llamas and alpacas,1967,Peru,4089000,67.4
+Llamas and alpacas,1968,Peru,4227000,67.6
+Llamas and alpacas,1969,Peru,4530300,68.3
+Llamas and alpacas,1970,Peru,4764000,69.3
+Llamas and alpacas,1971,Peru,4310600,66.6
+Llamas and alpacas,1972,Peru,4033950,64.6
+Llamas and alpacas,1973,Peru,4028400,64.1
+Llamas and alpacas,1974,Peru,4036900,63.6
+Llamas and alpacas,1975,Peru,3869400,62.1
+Llamas and alpacas,1976,Peru,3805900,61.2
+Llamas and alpacas,1977,Peru,3321400,57.4
+Llamas and alpacas,1978,Peru,3397500,57.4
+Llamas and alpacas,1979,Peru,3542500,59.8
+Llamas and alpacas,1980,Peru,3525800,60.3
+Llamas and alpacas,1981,Peru,3538900,60.1
+Llamas and alpacas,1982,Peru,3605600,60.2
+Llamas and alpacas,1983,Peru,3471100,61.3
+Llamas and alpacas,1984,Peru,3539600,69.6
+Llamas and alpacas,1985,Peru,3502900,67.9
+Llamas and alpacas,1986,Peru,3679500,69.0
+Llamas and alpacas,1987,Peru,3726900,69.3
+Llamas and alpacas,1988,Peru,3816200,70.0
+Llamas and alpacas,1989,Peru,3818900,69.5
+Llamas and alpacas,1990,Peru,3757900,69.1
+Llamas and alpacas,1991,Peru,3732500,69.3
+Llamas and alpacas,1992,Peru,3726000,68.8
+Llamas and alpacas,1993,Peru,3705000,68.3
+Llamas and alpacas,1994,Peru,3774273,68.3
+Llamas and alpacas,1995,Peru,3829266,68.1
+Llamas and alpacas,1996,Peru,3786649,67.3
+Llamas and alpacas,1997,Peru,3795742,67.2
+Llamas and alpacas,1998,Peru,3807371,67.3
+Llamas and alpacas,1999,Peru,4146912,68.0
+Llamas and alpacas,2000,Peru,4191029,67.2
+Llamas and alpacas,2001,Peru,4145494,66.4
+Llamas and alpacas,2002,Peru,4325213,66.1
+Llamas and alpacas,2003,Peru,4380000,66.0
+Llamas and alpacas,2004,Peru,4400000,65.4
+Llamas and alpacas,2005,Peru,4866830,67.1
+Llamas and alpacas,2006,Peru,4881728,66.6
+Llamas and alpacas,2007,Peru,4961765,66.4
+Llamas and alpacas,2008,Peru,5043588,66.8
+Llamas and alpacas,2009,Peru,5343175,65.3
+Llamas and alpacas,2010,Peru,5422668,67.2
+Llamas and alpacas,2011,Peru,5548870,64.3
+Llamas and alpacas,2012,Peru,5121765,61.9
+Llamas and alpacas,2013,Peru,5239404,61.8
+Llamas and alpacas,2014,Peru,5527710,62.7
+Llamas and alpacas,2015,Peru,5513165,63.3
+Llamas and alpacas,2016,Peru,5424246,63.2
+Llamas and alpacas,2017,Peru,5436911,64.0
+Llamas and alpacas,2018,Peru,5477970,64.3
+Llamas and alpacas,2019,Peru,5551970,64.6
+Llamas and alpacas,2020,Peru,5535972,64.5
+Llamas and alpacas,2021,Peru,5560313,64.4
+Llamas and alpacas,2022,Peru,5603339,64.6
+Llamas and alpacas,2023,Peru,5555809,64.7
+Llamas and alpacas,2024,Peru,5602727,65.0
+Chickens,1961,United States of America,751000000,19.2
+Chickens,1962,United States of America,782000000,19.3
+Chickens,1963,United States of America,780000000,18.7
+Chickens,1964,United States of America,792000000,18.7
+Chickens,1965,United States of America,833500000,19.2
+Chickens,1966,United States of America,851300000,19.2
+Chickens,1967,United States of America,881700000,18.9
+Chickens,1968,United States of America,887400000,18.4
+Chickens,1969,United States of America,912700000,18.3
+Chickens,1970,United States of America,920900000,17.7
+Chickens,1971,United States of America,925000000,17.2
+Chickens,1972,United States of America,935000000,16.9
+Chickens,1973,United States of America,907000000,16.0
+Chickens,1974,United States of America,909000000,15.7
+Chickens,1975,United States of America,886800000,15.0
+Chickens,1976,United States of America,926000000,15.3
+Chickens,1977,United States of America,954000000,15.2
+Chickens,1978,United States of America,1001000000,15.2
+Chickens,1979,United States of America,1060000000,15.3
+Chickens,1980,United States of America,1053000000,14.6
+Chickens,1981,United States of America,1078000000,14.3
+Chickens,1982,United States of America,1072000000,13.8
+Chickens,1983,United States of America,1064000000,13.4
+Chickens,1984,"China, mainland",1120000000,13.5
+Chickens,1985,"China, mainland",1200000000,13.9
+Chickens,1986,"China, mainland",1370000000,15.1
+Chickens,1987,"China, mainland",1570000000,16.4
+Chickens,1988,"China, mainland",1775000000,17.9
+Chickens,1989,"China, mainland",1900000000,18.5
+Chickens,1990,"China, mainland",2000000000,18.8
+Chickens,1991,"China, mainland",2223000000,20.6
+Chickens,1992,"China, mainland",2350000000,21.0
+Chickens,1993,"China, mainland",2600000000,22.2
+Chickens,1994,"China, mainland",2900000000,23.6
+Chickens,1995,"China, mainland",3035680000,24.0
+Chickens,1996,"China, mainland",3369000000,25.3
+Chickens,1997,"China, mainland",3870000000,27.7
+Chickens,1998,"China, mainland",3000000000,23.2
+Chickens,1999,"China, mainland",3300000000,24.6
+Chickens,2000,"China, mainland",3500000000,24.8
+Chickens,2001,"China, mainland",3650000000,24.9
+Chickens,2002,"China, mainland",3980000000,25.1
+Chickens,2003,"China, mainland",3860000000,24.2
+Chickens,2004,"China, mainland",4100000000,24.9
+Chickens,2005,"China, mainland",4335000000,25.5
+Chickens,2006,"China, mainland",4345000000,25.0
+Chickens,2007,"China, mainland",4600000000,25.4
+Chickens,2008,"China, mainland",4925000000,26.2
+Chickens,2009,"China, mainland",5120000000,26.2
+Chickens,2010,"China, mainland",5200000000,25.9
+Chickens,2011,"China, mainland",4610000000,23.2
+Chickens,2012,"China, mainland",4817670000,23.6
+Chickens,2013,"China, mainland",4741500000,22.7
+Chickens,2014,"China, mainland",4539500000,21.5
+Chickens,2015,"China, mainland",4695496000,21.5
+Chickens,2016,"China, mainland",4878071000,21.6
+Chickens,2017,"China, mainland",5032945000,20.4
+Chickens,2018,"China, mainland",5128792000,20.4
+Chickens,2019,"China, mainland",5178077000,20.1
+Chickens,2020,"China, mainland",5200676000,20.0
+Chickens,2021,"China, mainland",5212725000,20.0
+Chickens,2022,"China, mainland",5194411000,19.4
+Chickens,2023,"China, mainland",5219059000,19.3
+Chickens,2024,"China, mainland",5243707000,18.9
+Ducks,1961,"China, mainland",96000000,49.6
+Ducks,1962,"China, mainland",99000000,49.2
+Ducks,1963,"China, mainland",103000000,49.0
+Ducks,1964,"China, mainland",108000000,50.0
+Ducks,1965,"China, mainland",110000000,49.4
+Ducks,1966,"China, mainland",113000000,49.2
+Ducks,1967,"China, mainland",117000000,49.4
+Ducks,1968,"China, mainland",122000000,49.8
+Ducks,1969,"China, mainland",125000000,50.0
+Ducks,1970,"China, mainland",127000000,49.5
+Ducks,1971,"China, mainland",133000000,49.8
+Ducks,1972,"China, mainland",137000000,49.6
+Ducks,1973,"China, mainland",144000000,49.3
+Ducks,1974,"China, mainland",149000000,49.6
+Ducks,1975,"China, mainland",152000000,51.5
+Ducks,1976,"China, mainland",160000000,52.1
+Ducks,1977,"China, mainland",163000000,52.6
+Ducks,1978,"China, mainland",169000000,51.5
+Ducks,1979,"China, mainland",171000000,50.4
+Ducks,1980,"China, mainland",182000000,51.7
+Ducks,1981,"China, mainland",186000000,51.6
+Ducks,1982,"China, mainland",189000000,49.8
+Ducks,1983,"China, mainland",193000000,48.7
+Ducks,1984,"China, mainland",196000000,48.6
+Ducks,1985,"China, mainland",212000000,50.0
+Ducks,1986,"China, mainland",238000000,51.8
+Ducks,1987,"China, mainland",274000000,54.6
+Ducks,1988,"China, mainland",280000000,54.6
+Ducks,1989,"China, mainland",290000000,55.0
+Ducks,1990,"China, mainland",316000000,56.3
+Ducks,1991,"China, mainland",330000000,58.6
+Ducks,1992,"China, mainland",390000000,59.4
+Ducks,1993,"China, mainland",430000000,60.9
+Ducks,1994,"China, mainland",465000000,62.1
+Ducks,1995,"China, mainland",505000000,63.9
+Ducks,1996,"China, mainland",554600000,65.8
+Ducks,1997,"China, mainland",636000000,68.1
+Ducks,1998,"China, mainland",500000000,63.5
+Ducks,1999,"China, mainland",550000000,64.6
+Ducks,2000,"China, mainland",600000000,65.2
+Ducks,2001,"China, mainland",625000000,65.0
+Ducks,2002,"China, mainland",676000000,65.2
+Ducks,2003,"China, mainland",650000000,64.5
+Ducks,2004,"China, mainland",700000000,67.6
+Ducks,2005,"China, mainland",720000000,67.3
+Ducks,2006,"China, mainland",730000000,67.0
+Ducks,2007,"China, mainland",680000000,64.7
+Ducks,2008,"China, mainland",730000000,65.9
+Ducks,2009,"China, mainland",741000000,66.1
+Ducks,2010,"China, mainland",787000000,66.6
+Ducks,2011,"China, mainland",666500000,61.1
+Ducks,2012,"China, mainland",696530000,62.5
+Ducks,2013,"China, mainland",685500000,62.5
+Ducks,2014,"China, mainland",656300000,61.8
+Ducks,2015,"China, mainland",675370000,61.6
+Ducks,2016,"China, mainland",700201000,62.9
+Ducks,2017,"China, mainland",710828000,62.1
+Ducks,2018,"China, mainland",710618000,62.3
+Ducks,2019,"China, mainland",716526000,62.1
+Ducks,2020,"China, mainland",749024000,62.8
+Ducks,2021,"China, mainland",772098000,63.7
+Ducks,2022,"China, mainland",800000000,64.3
+Ducks,2023,"China, mainland",820000000,65.8
+Ducks,2024,"China, mainland",830219000,65.1
+Geese,1961,"China, mainland",15000000,40.9
+Geese,1962,"China, mainland",16000000,42.4
+Geese,1963,"China, mainland",18000000,46.8
+Geese,1964,"China, mainland",20000000,48.9
+Geese,1965,"China, mainland",22000000,50.5
+Geese,1966,"China, mainland",23000000,51.7
+Geese,1967,"China, mainland",25000000,52.1
+Geese,1968,"China, mainland",27000000,53.7
+Geese,1969,"China, mainland",29000000,55.3
+Geese,1970,"China, mainland",31000000,56.8
+Geese,1971,"China, mainland",32000000,56.8
+Geese,1972,"China, mainland",35000000,60.7
+Geese,1973,"China, mainland",37000000,61.2
+Geese,1974,"China, mainland",38000000,62.0
+Geese,1975,"China, mainland",40000000,63.7
+Geese,1976,"China, mainland",42000000,66.6
+Geese,1977,"China, mainland",43000000,66.9
+Geese,1978,"China, mainland",45000000,66.9
+Geese,1979,"China, mainland",47000000,68.4
+Geese,1980,"China, mainland",49000000,70.7
+Geese,1981,"China, mainland",51000000,70.9
+Geese,1982,"China, mainland",53000000,69.6
+Geese,1983,"China, mainland",55000000,68.9
+Geese,1984,"China, mainland",56000000,69.0
+Geese,1985,"China, mainland",59000000,69.4
+Geese,1986,"China, mainland",66000000,71.3
+Geese,1987,"China, mainland",75000000,73.8
+Geese,1988,"China, mainland",86000000,75.6
+Geese,1989,"China, mainland",90000000,76.6
+Geese,1990,"China, mainland",103000000,78.3
+Geese,1991,"China, mainland",120000000,80.1
+Geese,1992,"China, mainland",130000000,72.9
+Geese,1993,"China, mainland",160000000,76.6
+Geese,1994,"China, mainland",175000000,77.4
+Geese,1995,"China, mainland",199500000,79.5
+Geese,1996,"China, mainland",185000000,78.5
+Geese,1997,"China, mainland",212400000,81.0
+Geese,1998,"China, mainland",177000000,81.5
+Geese,1999,"China, mainland",185000000,79.7
+Geese,2000,"China, mainland",200000000,80.0
+Geese,2001,"China, mainland",205000000,81.7
+Geese,2002,"China, mainland",232506000,80.8
+Geese,2003,"China, mainland",225230000,78.5
+Geese,2004,"China, mainland",258121000,81.9
+Geese,2005,"China, mainland",275000000,84.0
+Geese,2006,"China, mainland",290000000,85.8
+Geese,2007,"China, mainland",240000000,78.0
+Geese,2008,"China, mainland",300000000,84.4
+Geese,2009,"China, mainland",313000000,84.1
+Geese,2010,"China, mainland",325000000,83.0
+Geese,2011,"China, mainland",277827000,81.5
+Geese,2012,"China, mainland",290220000,82.4
+Geese,2013,"China, mainland",285330000,82.0
+Geese,2014,"China, mainland",273450000,80.6
+Geese,2015,"China, mainland",285654000,81.2
+Geese,2016,"China, mainland",300764000,85.5
+Geese,2017,"China, mainland",311458000,85.3
+Geese,2018,"China, mainland",317452000,84.8
+Geese,2019,"China, mainland",321759000,85.7
+Geese,2020,"China, mainland",323938000,86.4
+Geese,2021,"China, mainland",328574000,86.5
+Geese,2022,"China, mainland",326830000,86.3
+Geese,2023,"China, mainland",329475000,86.3
+Geese,2024,"China, mainland",332169000,86.8
+Turkeys,1961,United States of America,107496000,52.6
+Turkeys,1962,United States of America,91837000,52.8
+Turkeys,1963,United States of America,93849000,58.2
+Turkeys,1964,United States of America,100892000,65.6
+Turkeys,1965,United States of America,105703000,68.3
+Turkeys,1966,United States of America,116285000,69.8
+Turkeys,1967,United States of America,126314000,72.5
+Turkeys,1968,United States of America,106512000,68.6
+Turkeys,1969,United States of America,106529000,67.4
+Turkeys,1970,United States of America,116139000,64.9
+Turkeys,1971,United States of America,119657000,59.3
+Turkeys,1972,United States of America,128664000,60.3
+Turkeys,1973,United States of America,132231000,59.2
+Turkeys,1974,United States of America,131909000,56.9
+Turkeys,1975,United States of America,124165000,54.4
+Turkeys,1976,United States of America,140021000,61.5
+Turkeys,1977,United States of America,136390000,55.2
+Turkeys,1978,United States of America,138939000,52.0
+Turkeys,1979,United States of America,156457000,52.9
+Turkeys,1980,United States of America,165243000,52.6
+Turkeys,1981,United States of America,170876000,52.8
+Turkeys,1982,United States of America,165464000,51.4
+Turkeys,1983,United States of America,170723000,52.0
+Turkeys,1984,United States of America,171296000,52.3
+Turkeys,1985,United States of America,185427000,54.0
+Turkeys,1986,United States of America,207232000,56.2
+Turkeys,1987,United States of America,240438000,60.5
+Turkeys,1988,United States of America,242421000,60.7
+Turkeys,1989,United States of America,261394000,62.7
+Turkeys,1990,United States of America,282445000,64.7
+Turkeys,1991,United States of America,95000000,39.3
+Turkeys,1992,United States of America,97000000,42.9
+Turkeys,1993,United States of America,96000000,42.4
+Turkeys,1994,United States of America,96000000,40.2
+Turkeys,1995,United States of America,97000000,40.1
+Turkeys,1996,United States of America,101000000,40.5
+Turkeys,1997,United States of America,100000000,39.4
+Turkeys,1998,United States of America,95000000,38.0
+Turkeys,1999,United States of America,90000000,36.4
+Turkeys,2000,United States of America,90000000,34.9
+Turkeys,2001,United States of America,91000000,34.4
+Turkeys,2002,United States of America,92000000,33.7
+Turkeys,2003,United States of America,90000000,34.3
+Turkeys,2004,United States of America,85000000,32.9
+Turkeys,2005,United States of America,83000000,32.3
+Turkeys,2006,United States of America,85000000,32.6
+Turkeys,2007,United States of America,89000000,33.3
+Turkeys,2008,United States of America,91000000,33.4
+Turkeys,2009,United States of America,82000000,31.2
+Turkeys,2010,United States of America,81000000,30.5
+Turkeys,2011,United States of America,83000000,31.1
+Turkeys,2012,United States of America,84000000,30.3
+Turkeys,2013,United States of America,80000000,29.6
+Turkeys,2014,United States of America,79000000,29.3
+Turkeys,2015,United States of America,78000000,28.7
+Turkeys,2016,United States of America,81000000,28.6
+Turkeys,2017,United States of America,82000000,29.0
+Turkeys,2018,United States of America,79000000,29.1
+Turkeys,2019,United States of America,76000000,28.6
+Turkeys,2020,United States of America,74000000,27.8
+Turkeys,2021,United States of America,72000000,27.7
+Turkeys,2022,United States of America,70000000,27.7
+Turkeys,2023,United States of America,73000000,28.7
+Turkeys,2024,United States of America,67000000,27.5
+Other birds,1991,Egypt,21464000,51.2
+Other birds,1992,Egypt,24918000,52.0
+Other birds,1993,Egypt,28928000,58.2
+Other birds,1994,Egypt,33584000,62.0
+Other birds,1995,Egypt,36942000,63.8
+Other birds,1996,Egypt,34994000,62.5
+Other birds,1997,Egypt,36464000,63.4
+Other birds,1998,Egypt,12600000,38.8
+Other birds,1999,Egypt,13000000,39.8
+Other birds,2000,Egypt,13100000,39.9
+Other birds,2001,Egypt,13100000,40.6
+Other birds,2002,Egypt,13200000,40.5
+Other birds,2003,Egypt,13200000,40.3
+Other birds,2004,Egypt,13200000,40.7
+Other birds,2005,Egypt,13200000,41.3
+Other birds,2006,Egypt,13200000,40.8
+Other birds,2007,Egypt,13200000,40.7
+Other birds,2008,Egypt,13200000,40.7
+Other birds,2009,Egypt,13200000,41.2
+Other birds,2010,Egypt,13250000,41.4
+Other birds,2011,Egypt,13250000,41.6
+Other birds,2012,Egypt,13300000,41.7
+Other birds,2013,Egypt,13300000,41.7
+Other birds,2014,Egypt,13250000,41.7
+Other birds,2015,Egypt,12811000,41.7
+Other birds,2016,Egypt,12991000,42.0
+Other birds,2017,Egypt,12799000,43.1
+Other birds,2018,Egypt,12449000,47.7
+Other birds,2019,Egypt,12608000,48.3
+Other birds,2020,Egypt,12385000,48.6
+Other birds,2021,Egypt,12394000,48.8
+Other birds,2022,Egypt,12193000,48.4
+Other birds,2023,Egypt,12034000,48.6
+Other birds,2024,Egypt,11816000,48.8
+Rabbits and hares,1961,France,38000000,38.8
+Rabbits and hares,1962,France,38000000,37.5
+Rabbits and hares,1963,France,38000000,36.5
+Rabbits and hares,1964,France,36000000,34.2
+Rabbits and hares,1965,France,36000000,33.5
+Rabbits and hares,1966,France,35000000,31.8
+Rabbits and hares,1967,France,35000000,30.9
+Rabbits and hares,1968,France,35000000,29.5
+Rabbits and hares,1969,France,35000000,28.1
+Rabbits and hares,1970,France,36000000,27.6
+Rabbits and hares,1971,France,35000000,25.2
+Rabbits and hares,1972,France,37000000,24.5
+Rabbits and hares,1973,"China, mainland",37000000,23.6
+Rabbits and hares,1974,Italy,40260000,24.2
+Rabbits and hares,1975,Italy,41760000,24.4
+Rabbits and hares,1976,"China, mainland",43000000,25.7
+Rabbits and hares,1977,"China, mainland",45000000,26.3
+Rabbits and hares,1978,Italy,47430000,27.3
+Rabbits and hares,1979,Italy,53200000,28.7
+Rabbits and hares,1980,Italy,56000000,30.0
+Rabbits and hares,1981,Italy,57800000,30.6
+Rabbits and hares,1982,"China, mainland",58000000,29.6
+Rabbits and hares,1983,"China, mainland",63000000,31.4
+Rabbits and hares,1984,"China, mainland",66000000,32.4
+Rabbits and hares,1985,"China, mainland",68987000,33.6
+Rabbits and hares,1986,"China, mainland",101797000,42.0
+Rabbits and hares,1987,"China, mainland",139000000,49.1
+Rabbits and hares,1988,"China, mainland",145000000,49.4
+Rabbits and hares,1989,"China, mainland",150000000,51.1
+Rabbits and hares,1990,"China, mainland",155000000,42.6
+Rabbits and hares,1991,"China, mainland",162000000,49.7
+Rabbits and hares,1992,"China, mainland",165000000,74.5
+Rabbits and hares,1993,"China, mainland",175000000,74.7
+Rabbits and hares,1994,"China, mainland",185000000,75.1
+Rabbits and hares,1995,"China, mainland",149382000,71.7
+Rabbits and hares,1996,"China, mainland",155000000,71.7
+Rabbits and hares,1997,"China, mainland",160000000,76.1
+Rabbits and hares,1998,"China, mainland",168000000,77.1
+Rabbits and hares,1999,"China, mainland",175000000,76.7
+Rabbits and hares,2000,"China, mainland",185000000,75.7
+Rabbits and hares,2001,"China, mainland",190000000,73.8
+Rabbits and hares,2002,"China, mainland",191247000,73.7
+Rabbits and hares,2003,"China, mainland",194221000,73.8
+Rabbits and hares,2004,"China, mainland",196609000,72.2
+Rabbits and hares,2005,"China, mainland",202161000,72.9
+Rabbits and hares,2006,"China, mainland",217641000,73.5
+Rabbits and hares,2007,"China, mainland",213149000,72.1
+Rabbits and hares,2008,"China, mainland",202000000,69.9
+Rabbits and hares,2009,"China, mainland",210000000,71.6
+Rabbits and hares,2010,"China, mainland",218000000,73.0
+Rabbits and hares,2011,"China, mainland",220000000,72.5
+Rabbits and hares,2012,"China, mainland",225000000,73.6
+Rabbits and hares,2013,"China, mainland",223453000,72.8
+Rabbits and hares,2014,"China, mainland",222746000,72.3
+Rabbits and hares,2015,"China, mainland",216034000,71.3
+Rabbits and hares,2016,"China, mainland",168180000,66.2
+Rabbits and hares,2017,"China, mainland",121140000,58.5
+Rabbits and hares,2018,"China, mainland",120339000,59.1
+Rabbits and hares,2019,"China, mainland",119377000,58.0
+Rabbits and hares,2020,"China, mainland",109170000,57.6
+Rabbits and hares,2021,"China, mainland",106934000,57.6
+Rabbits and hares,2022,"China, mainland",111494000,54.3
+Rabbits and hares,2023,"China, mainland",112347000,54.6
+Rabbits and hares,2024,"China, mainland",114905000,54.7
+Other rodents,1961,Peru,20282000,98.2
+Other rodents,1962,Peru,20485000,98.2
+Other rodents,1963,Peru,20691000,98.2
+Other rodents,1964,Peru,20900000,98.2
+Other rodents,1965,Peru,20950000,98.3
+Other rodents,1966,Peru,20976000,98.3
+Other rodents,1967,Peru,20712000,98.2
+Other rodents,1968,Peru,20572000,98.2
+Other rodents,1969,Peru,20511000,98.2
+Other rodents,1970,Peru,20619000,98.2
+Other rodents,1971,Peru,20629000,98.2
+Other rodents,1972,Peru,20732000,98.3
+Other rodents,1973,Peru,20521000,98.2
+Other rodents,1974,Peru,20726000,98.3
+Other rodents,1975,Peru,21239000,98.3
+Other rodents,1976,Peru,21260000,98.3
+Other rodents,1977,Peru,21278000,98.3
+Other rodents,1978,Peru,21296000,98.3
+Other rodents,1979,Peru,21310000,98.3
+Other rodents,1980,Peru,21330000,98.3
+Other rodents,1981,Peru,21345000,98.3
+Other rodents,1982,Peru,21360000,98.3
+Other rodents,1983,Peru,21400000,98.3
+Other rodents,1984,Peru,21500000,98.3
+Other rodents,1985,Peru,21500000,98.3
+Other rodents,1986,Peru,22000000,98.3
+Other rodents,1987,Peru,22000000,98.3
+Other rodents,1988,Peru,22000000,98.3
+Other rodents,1989,Peru,22000000,98.2
+Other rodents,1990,Peru,22000000,98.2
+Other rodents,1991,Peru,22500000,98.2
+Other rodents,1992,Peru,22500000,98.2
+Other rodents,1993,Peru,22500000,98.2
+Other rodents,1994,Peru,22500000,98.2
+Other rodents,1995,Peru,22500000,98.2
+Other rodents,1996,Peru,22500000,98.2
+Other rodents,1997,Peru,22500000,98.2
+Other rodents,1998,Peru,18500000,97.8
+Other rodents,1999,Peru,14500000,97.2
+Other rodents,2000,Peru,15000000,97.3
+Other rodents,2001,Peru,15200000,97.3
+Other rodents,2002,Peru,15500000,97.4
+Other rodents,2003,Peru,15800000,97.4
+Other rodents,2004,Peru,16000000,97.4
+Other rodents,2005,Peru,16500000,97.5
+Other rodents,2006,Peru,16500000,97.5
+Other rodents,2007,Peru,17000000,97.6
+Other rodents,2008,Peru,17500000,97.6
+Other rodents,2009,Peru,17800000,97.7
+Other rodents,2010,Peru,18000000,97.7
+Other rodents,2011,Peru,18000000,97.7
+Other rodents,2012,Peru,18500000,97.8
+Other rodents,2013,Peru,18500000,97.8
+Other rodents,2014,Peru,18500000,97.8
+Other rodents,2015,Peru,18524000,97.8
+Other rodents,2016,Peru,18527000,97.8
+Other rodents,2017,Peru,18527000,97.8
+Other rodents,2018,Peru,18525000,97.8
+Other rodents,2019,Peru,18519000,97.8
+Other rodents,2020,Peru,18512000,97.8
+Other rodents,2021,Peru,18334000,97.7
+Other rodents,2022,Peru,18392000,97.7
+Other rodents,2023,Peru,18415000,97.7
+Other rodents,2024,Peru,18438000,97.7

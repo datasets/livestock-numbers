@@ -1,0 +1,809 @@
+{
+  "name": "livestock-numbers",
+  "title": "Livestock Numbers by Country and Animal",
+  "description": "How many cattle, chickens, pigs, sheep and other farm animals each country keeps, every year since 1961. The world has about 28 billion chickens, more than three for every person.",
+  "keywords": [
+    "livestock numbers by country",
+    "cattle by country",
+    "number of chickens in the world",
+    "chicken population",
+    "pigs by country",
+    "sheep by country",
+    "goats",
+    "farm animals",
+    "livestock data",
+    "fao livestock statistics"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (FAO database terms)",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAO, FAOSTAT: Crops and livestock products",
+      "path": "https://www.fao.org/faostat/en/#data/QCL"
+    },
+    {
+      "title": "FAO, FAOSTAT: Annual population (UN World Population Prospects 2024)",
+      "path": "https://www.fao.org/faostat/en/#data/OA"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 550,
+    "gate": {
+      "minRows": 99000,
+      "key": [
+        "country",
+        "species",
+        "year"
+      ],
+      "maxKeyLoss": 500,
+      "dateField": "year",
+      "resources": {
+        "data/regions.csv": {
+          "minRows": 28000,
+          "key": [
+            "area",
+            "species",
+            "year"
+          ],
+          "dateField": "year"
+        },
+        "data/world.csv": {
+          "minRows": 64,
+          "key": "year",
+          "dateField": "year"
+        },
+        "data/top-keepers.csv": {
+          "minRows": 1058,
+          "key": [
+            "species",
+            "year"
+          ],
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/livestock.csv",
+      "name": "livestock",
+      "title": "Animals kept, one row per country, animal and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "species",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, with FAO's name. Mainland China, Hong Kong, Macao and Taiwan are separate rows; former countries such as the USSR stop when their successors start.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166 three-letter country code. Blank for former countries.",
+            "constraints": {
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "area_code",
+            "type": "integer",
+            "description": "FAO's area code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Kind of animal.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Cattle",
+                "Buffaloes",
+                "Sheep",
+                "Goats",
+                "Pigs",
+                "Horses",
+                "Donkeys",
+                "Mules and hinnies",
+                "Camels",
+                "Llamas and alpacas",
+                "Chickens",
+                "Ducks",
+                "Geese",
+                "Turkeys",
+                "Other birds",
+                "Rabbits and hares",
+                "Other rodents"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year. Animals counted between 1 October of the year before and 30 September of this one.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "head",
+            "type": "integer",
+            "description": "Animals alive at the count, number of animals (not animals slaughtered in the year).",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "Where the figure comes from: official (reported by the country), estimate (FAO), imputed (filled in by FAO with a model), external (another international organization) or unofficial.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "official",
+                "estimate",
+                "imputed",
+                "external",
+                "unofficial"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/regions.csv",
+      "name": "regions",
+      "title": "Animals kept, FAO totals for the world, continents and groupings",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area",
+          "species",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "World, continent, sub-region or grouping, with FAO's name. \"China, total\" is mainland China, Hong Kong, Macao and Taiwan together.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "world, continent, sub-region, grouping (such as the European Union) or China total. Add up only one type; groupings overlap the others.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "world",
+                "continent",
+                "sub-region",
+                "grouping",
+                "China total"
+              ]
+            }
+          },
+          {
+            "name": "area_code",
+            "type": "integer",
+            "description": "FAO's area code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Kind of animal.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Cattle",
+                "Buffaloes",
+                "Sheep",
+                "Goats",
+                "Pigs",
+                "Horses",
+                "Donkeys",
+                "Mules and hinnies",
+                "Camels",
+                "Llamas and alpacas",
+                "Chickens",
+                "Ducks",
+                "Geese",
+                "Turkeys",
+                "Other birds",
+                "Rabbits and hares",
+                "Other rodents"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year. Animals counted between 1 October of the year before and 30 September of this one.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "head",
+            "type": "integer",
+            "description": "Animals alive at the count, number of animals (not animals slaughtered in the year).",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "Where the figure comes from: official (reported by the country), estimate (FAO), imputed (filled in by FAO with a model), external (another international organization) or unofficial.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "official",
+                "estimate",
+                "imputed",
+                "external",
+                "unofficial"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/world.csv",
+      "name": "world",
+      "title": "Animals and people in the world, one row per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year. Animals counted between 1 October of the year before and 30 September of this one.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "World population, number of people (UN World Population Prospects 2024).",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "cattle",
+            "type": "integer",
+            "description": "Cattle, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "buffaloes",
+            "type": "integer",
+            "description": "Buffaloes, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sheep",
+            "type": "integer",
+            "description": "Sheep, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "goats",
+            "type": "integer",
+            "description": "Goats, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "pigs",
+            "type": "integer",
+            "description": "Pigs, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "horses",
+            "type": "integer",
+            "description": "Horses, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "donkeys",
+            "type": "integer",
+            "description": "Donkeys, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mules_and_hinnies",
+            "type": "integer",
+            "description": "Mules and hinnies, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "camels",
+            "type": "integer",
+            "description": "Camels, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "llamas_and_alpacas",
+            "type": "integer",
+            "description": "Llamas and alpacas, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "chickens",
+            "type": "integer",
+            "description": "Chickens, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ducks",
+            "type": "integer",
+            "description": "Ducks, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "geese",
+            "type": "integer",
+            "description": "Geese, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "turkeys",
+            "type": "integer",
+            "description": "Turkeys, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "other_birds",
+            "type": "integer",
+            "description": "Other farmed birds, number alive in the world. Blank before 1991, when FAO's figures start.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "rabbits_and_hares",
+            "type": "integer",
+            "description": "Rabbits and hares, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "other_rodents",
+            "type": "integer",
+            "description": "Other rodents, such as guinea pigs, number alive in the world.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/top-keepers.csv",
+      "name": "top-keepers",
+      "title": "The country with the most of each animal, every year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "species",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Kind of animal.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Cattle",
+                "Buffaloes",
+                "Sheep",
+                "Goats",
+                "Pigs",
+                "Horses",
+                "Donkeys",
+                "Mules and hinnies",
+                "Camels",
+                "Llamas and alpacas",
+                "Chickens",
+                "Ducks",
+                "Geese",
+                "Turkeys",
+                "Other birds",
+                "Rabbits and hares",
+                "Other rodents"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year. Animals counted between 1 October of the year before and 30 September of this one.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "The country with the most animals of that kind that year, among those FAO publishes a figure for.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "head",
+            "type": "integer",
+            "description": "Animals alive there, number of animals.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_of_world",
+            "type": "number",
+            "description": "Share of FAO's world total, %.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "chickens-and-people",
+      "title": "The world keeps more than three chickens for every person",
+      "description": "Animals and people alive each year, in billions. Chickens went from 3.9 billion in 1961 to 27.7 billion in 2024, seven times as many, while the number of people rose from 3.1 to 8.2 billion. Cattle, sheep, goats and pigs together went from 2.7 to 5.1 billion, so there are fewer of them per person than there were.",
+      "resources": [
+        "world"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.chickens) / 1e9",
+            "as": "Chickens"
+          },
+          {
+            "calculate": "toNumber(datum.people) / 1e9",
+            "as": "People"
+          },
+          {
+            "calculate": "(toNumber(datum.cattle) + toNumber(datum.sheep) + toNumber(datum.goats) + toNumber(datum.pigs)) / 1e9",
+            "as": "Cattle, sheep, goats and pigs"
+          },
+          {
+            "fold": [
+              "Chickens",
+              "People",
+              "Cattle, sheep, goats and pigs"
+            ],
+            "as": [
+              "kind",
+              "v"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "tickCount": 7,
+              "grid": false
+            },
+            "scale": {
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Billions alive",
+            "axis": {
+              "tickCount": 6
+            },
+            "scale": {
+              "zero": true
+            }
+          },
+          "color": {
+            "field": "kind",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "Chickens",
+                "People",
+                "Cattle, sheep, goats and pigs"
+              ],
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#8b929d"
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 60,
+              "opacity": 0
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "kind",
+                  "title": "Kind"
+                },
+                {
+                  "field": "v",
+                  "title": "Billions",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2010"
+              },
+              {
+                "calculate": "datum.kind === 'Chickens' ? datum.v + 2 : datum.kind === 'People' ? datum.v + 1.2 : datum.v - 1.3",
+                "as": "ly"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "ly",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "kind"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "who-keeps-the-most",
+      "title": "China keeps nearly nine in ten of the world's farmed geese",
+      "description": "For each kind of animal, the country with the most and its share of the world total in 2024. Mainland China leads for six of the 14, including two-thirds of the ducks and 44% of the pigs. India has over half the buffaloes. China's goose, duck and chicken numbers are FAO estimates, not official counts.",
+      "resources": [
+        "top-keepers"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 400,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.share_of_world)",
+            "as": "s"
+          },
+          {
+            "calculate": "toNumber(datum.head) / 1e6",
+            "as": "m"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === datum.last && indexof(['Other birds','Other rodents','Llamas and alpacas'], datum.species) < 0"
+          },
+          {
+            "calculate": "datum.country === 'China, mainland' ? 'China' : datum.country === 'United States of America' ? 'United States' : datum.country",
+            "as": "c"
+          },
+          {
+            "calculate": "datum.c + ' ' + format(datum.s, '.0f') + '%'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "species",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "s",
+              "order": "descending"
+            },
+            "axis": {
+              "labelFontSize": 12,
+              "labelLimit": 160,
+              "ticks": false,
+              "domain": false
+            }
+          },
+          "x": {
+            "field": "s",
+            "type": "quantitative",
+            "title": "Share of the world's animals held by the country with the most (%)",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            },
+            "axis": {
+              "tickCount": 5,
+              "grid": false
+            }
+          },
+          "tooltip": [
+            {
+              "field": "species",
+              "title": "Animal"
+            },
+            {
+              "field": "c",
+              "title": "Country with the most"
+            },
+            {
+              "field": "s",
+              "title": "Share of the world (%)",
+              "format": ".0f"
+            },
+            {
+              "field": "m",
+              "title": "Animals (millions)",
+              "format": ",.1f"
+            }
+          ]
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.7
+              }
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.c === 'China'",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
