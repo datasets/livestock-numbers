@@ -22,7 +22,7 @@ Every figure is the number of animals alive when they were counted, not the numb
 ## Caveats
 
 - **Many figures are estimates.** Under 40% of the 2024 country figures are official. For China's geese, ducks and chickens, only 1991 and 1992 are.
-- **Some jumps are changes in counting.** Indonesia's chicken figure went from 2.1 billion to 3.5 billion in 2017, two-thirds of that year's world increase. The US turkey figure fell from 282 million to 95 million in 1991, when the source changed.
+- **Some jumps look like changes in counting, not in animals.** Indonesia's chicken figure went from 2.1 billion to 3.5 billion in 2017, two-thirds of that year's world increase. The US turkey figure fell from 282 million to 95 million in 1991, when the source changed.
 - **Borders.** Mainland China, Hong Kong, Macao and Taiwan have separate rows; "China, total" is in the regions file. The USSR, Yugoslavia, Czechoslovakia, the old Sudan and others stop the year before their successors start.
 - **World totals can be higher than the countries added up**, by 3% for chickens and 14% for turkeys in 2024. FAO publishes no 2024 poultry figures for Germany, Italy, Spain and some others, but allows for them in its totals.
 - **The year ends in September.** Animals counted from October 2023 to September 2024 are listed under 2024.
