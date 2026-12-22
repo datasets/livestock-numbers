@@ -725,6 +725,7 @@
             "title": null,
             "sort": {
               "field": "s",
+              "op": "max",
               "order": "descending"
             },
             "axis": {
