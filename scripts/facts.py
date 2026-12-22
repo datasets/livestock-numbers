@@ -22,7 +22,7 @@ print("mainland China official poultry years:", sorted({(r["species"], r["year"]
 print("Indonesia chickens 2016, 2017:", H["Indonesia", "Chickens", 2016], H["Indonesia", "Chickens", 2017], "world rise", W[2017]["chickens"] - W[2016]["chickens"])
 U = "United States of America"; print("US turkeys 1990, 1991:", H[U, "Turkeys", 1990], H[U, "Turkeys", 1991])
 for s, k in (("Chickens", "chickens"), ("Turkeys", "turkeys")):
-    print(f"{s} {last}: world above sum of countries by {100*(1-sum(v for (c, sp, y), v in H.items() if sp == s and y == last)/W[last][k]):.1f}%")
+    print(f"{s} {last}: world above sum of countries by {100*(W[last][k]/sum(v for (c, sp, y), v in H.items() if sp == s and y == last)-1):.1f}%")
 print("mainland China pigs:", {y: H["China, mainland", "Pigs", y] for y in (2018, 2019, 2021, last)})
 s = next(r for r in read("archive/livestock-stocks.csv") if r["Element"].startswith("Producing"))
 print(f"chickens slaughtered for meat {last}: {float(s[f'Y{last}'])*1000:,.0f} = {float(s[f'Y{last}'])*1000/W[last]['chickens']:.2f} x chickens alive")

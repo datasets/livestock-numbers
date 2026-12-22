@@ -265,7 +265,7 @@
           {
             "name": "basis",
             "type": "string",
-            "description": "Where the figure comes from: official (reported by the country), estimate (FAO), imputed (filled in by FAO with a model), external (another international organization) or unofficial.",
+            "description": "How FAO labels the total: official, estimate, imputed (filled in by FAO with a model), external or unofficial. FAO adds these totals up itself, and even an official one can include estimates for some countries.",
             "constraints": {
               "required": true,
               "enum": [
@@ -676,7 +676,7 @@
     {
       "name": "who-keeps-the-most",
       "title": "China keeps nearly nine in ten of the world's farmed geese",
-      "description": "For each kind of animal, the country with the most and its share of the world total in 2024. Mainland China leads for six of the 14, including two-thirds of the ducks and 44% of the pigs. India has over half the buffaloes. China's goose, duck and chicken numbers are FAO estimates, not official counts.",
+      "description": "For each kind of animal, the country with the most and its share of the world total in 2024. Mainland China leads for six of the 14, including two-thirds of the ducks and 44% of the pigs. India has over half the buffaloes. Only the cattle, sheep and pig figures are official; the rest are FAO estimates.",
       "resources": [
         "top-keepers"
       ],

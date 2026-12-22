@@ -29,8 +29,8 @@ official share of 2024 rows: 38.5%
 mainland China official poultry years: [('Chickens', '1991'), ('Chickens', '1992'), ('Ducks', '1991'), ('Ducks', '1992'), ('Geese', '1991'), ('Geese', '1992')]
 Indonesia chickens 2016, 2017: 2088079000 3481181000 world rise 2092934000
 US turkeys 1990, 1991: 282445000 95000000
-Chickens 2024: world above sum of countries by 2.9%
-Turkeys 2024: world above sum of countries by 14.2%
+Chickens 2024: world above sum of countries by 3.0%
+Turkeys 2024: world above sum of countries by 16.6%
 mainland China pigs: {2018: 428171139, 2019: 310406902, 2021: 449224200, 2024: 427430000}
 chickens slaughtered for meat 2024: 78,533,923,000 = 2.84 x chickens alive
 ```
