@@ -43,7 +43,7 @@
         "species",
         "year"
       ],
-      "maxKeyLoss": 500,
+      "maxKeyLoss": 0.0051,
       "dateField": "year",
       "resources": {
         "data/regions.csv": {
